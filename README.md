@@ -15,6 +15,32 @@
 
 ## 3. Dec @ONO2
 
+### Set 1
+
+* Cold Duck Time [F] [link](https://www.youtube.com/watch?v=U3DJFqgjcOY)
+* If You Love Me Like You Say [G] [link](https://www.youtube.com/watch?v=0tOjDZuzs0M)
+* Yellow Moon [Cm] [link](https://www.youtube.com/watch?v=L1Y6W1FaSVQ)
+* Just One More [F] [link](https://www.youtube.com/watch?v=0GRfRaSkOX4)
+* Dont Change Horses [D] [link](https://www.youtube.com/watch?v=pLSybLugbG8)
+* Nothing Compares To You [C] [link](https://www.youtube.com/watch?v=pJbBTeGoTIY)
+* Junkie [G#] [link](https://www.youtube.com/watch?v=VbhKavdV5mE)
+* You Should Probably Leave [F#] [link](https://www.youtube.com/watch?v=8e7S8l4s1OM)
+* Whole Heart Of Mine [?] [link](https://ozgrooves.github.io/thmb/whole-heart-of-mine.mp3)
+
+### Set 2
+
+* Cissy Strut [C] [link](https://www.youtube.com/watch?v=MXI5Nuz6OHg)
+* You Dont Know What Love Is [Em] [link](https://www.youtube.com/watch?v=HxB3BnesOYw)
+* Mercury Blues [D] [link](https://www.youtube.com/watch?v=QsTfCITzISM)
+* I Can’t Be Satisfied [E] [link](https://www.youtube.com/watch?v=LG95MseHfgA)
+* When Something Is Wrong With My Baby [Bb] [link](https://www.youtube.com/watch?v=N3maCEAKZ0s)
+* Too Tired [A] [link](https://www.youtube.com/watch?v=zVT08ae57-g)
+* Crying Shame [A] [link](https://www.youtube.com/watch?v=hsVtx1jNjmo)
+* Can I Change My Mind [B] [link](https://www.youtube.com/watch?v=Vri3tPbV3c8)
+* Dont Let The Green Grass Fool You [C] [link](https://www.youtube.com/watch?v=LCl0HPyrdQg)
+
+[Back to top](#gigs)
+
 ### Lenni's Vorschläge
 
 * Dont change horses [D] [link](https://www.youtube.com/watch?v=pLSybLugbG8)
@@ -22,7 +48,7 @@
 * Can i change my mind [B] [link](https://www.youtube.com/watch?v=Vri3tPbV3c8)
 * Crying shame [A] [link](https://www.youtube.com/watch?v=hsVtx1jNjmo)
 * You should probably leave [F#] [link](https://www.youtube.com/watch?v=8e7S8l4s1OM)
-* Whole heart of mine [neuer song von lenni, wird er noch teilen] [link]()
+* Whole heart of mine [?] [link](https://ozgrooves.github.io/thmb/whole-heart-of-mine.mp3)
 * Bring it on home to me [F] [link](https://www.youtube.com/watch?v=g3ncYwtsQWY)
 * Junkie [G#] [link](https://www.youtube.com/watch?v=VbhKavdV5mE)
 * The best [G] [link](https://www.youtube.com/watch?v=8Afffdv5Tfg)
@@ -150,7 +176,7 @@ Same as 7. May ONO2 gig
 
 ### Set 2
 
-* Cisst Strut [C] [link](https://www.youtube.com/watch?v=MXI5Nuz6OHg)
+* Cissy Strut [C] [link](https://www.youtube.com/watch?v=MXI5Nuz6OHg)
 * Kiddio [B] [link](https://www.youtube.com/watch?v=-HyetYwVtHs)
 * A Real Mother For Ya [Fm] [link](https://www.youtube.com/watch?v=u8MviTtXkF0)
 * Wait On Time [A] [link](https://www.youtube.com/watch?v=pWh9L8cUXFQ)
