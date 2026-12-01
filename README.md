@@ -18,7 +18,7 @@
 ### Set 1
 
 * Cold Duck Time [F] [link](https://www.youtube.com/watch?v=U3DJFqgjcOY)
-* If You Love Me Like You Say [G] [link](https://www.youtube.com/watch?v=0tOjDZuzs0M)
+* If You Love Me Like You Say [G] [link](https://www.youtube.com/watch?v=PpJhniEka68)
 * Yellow Moon [Cm] [link](https://www.youtube.com/watch?v=L1Y6W1FaSVQ)
 * Just One More [F] [link](https://www.youtube.com/watch?v=0GRfRaSkOX4)
 * Dont Change Horses [D] [link](https://www.youtube.com/watch?v=pLSybLugbG8)
@@ -31,7 +31,7 @@
 
 * Cissy Strut [C] [link](https://www.youtube.com/watch?v=MXI5Nuz6OHg)
 * You Dont Know What Love Is [Em] [link](https://www.youtube.com/watch?v=HxB3BnesOYw)
-* Mercury Blues [D] [link](https://www.youtube.com/watch?v=QsTfCITzISM)
+* Mercury Blues [D] [link](https://www.youtube.com/watch?v=3T3MgIRUwj0)
 * I Can’t Be Satisfied [E] [link](https://www.youtube.com/watch?v=LG95MseHfgA)
 * When Something Is Wrong With My Baby [Bb] [link](https://www.youtube.com/watch?v=N3maCEAKZ0s)
 * Too Tired [A] [link](https://www.youtube.com/watch?v=zVT08ae57-g)
